@@ -1,0 +1,23 @@
+Refund Policy:
+Customers can request a refund within 14 days of purchase if the product has not been used.
+
+Delivery Policy:
+Standard delivery takes 3 to 5 business days.
+
+Support Policy:
+If a customer has a complaint, a support ticket should be created and reviewed by the support team.
+
+Privacy Policy:
+Customer personal data such as emails, phone numbers, and account numbers must be protected and should not be sent to external systems without masking.[CRefund Policy:
+Customers can request a refund within 14 days of purchase if the product has not been used.
+
+Delivery Policy:
+Standard delivery takes 3 to 5 business days.
+
+Support Policy:
+If a customer has a complaint, a support ticket should be created and reviewed by the support team.
+
+Privacy Policy:
+Customer personal data such as emails, phone numbers, and account numbers must be protected and should not be sent to external systems without masking.open app/rag.pyopen app/rag.py
+open app/rag.py
+python3 -c "from app.rag import ingest_documents; ingest_documents()"
